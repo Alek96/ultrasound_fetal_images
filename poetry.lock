@@ -1791,14 +1791,14 @@ tqdm = ["tqdm"]
 
 [[package]]
 name = "gdown"
-version = "7.0.0"
+version = "7.0.1"
 description = "Google Drive Public File/Folder Downloader"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "gdown-7.0.0-py3-none-any.whl", hash = "sha256:6559a0a326f4903183d00469ce1eebf14d4880e28200f6ddb1ff4f6f1a2ec04a"},
-    {file = "gdown-7.0.0.tar.gz", hash = "sha256:6e6d45ae0258049735a3d18c25cb1de4add9bf672e0c4bb11c53cd0cc9a270c4"},
+    {file = "gdown-7.0.1-py3-none-any.whl", hash = "sha256:4810e3a622595d8a3885e599a6f5538f6cd7fa92e91258e7d2f47bacac45e650"},
+    {file = "gdown-7.0.1.tar.gz", hash = "sha256:c47e37cb7dbeec4f98af17591eded9526b3b725941f726bf90df69d481e15125"},
 ]
 
 [package.dependencies]
@@ -7326,4 +7326,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.13"
-content-hash = "948a89583d7edc8cbbfd55e28f5d99261e5ad1bef43075f6794913394e06605d"
+content-hash = "fb639100a4253b51f0b69bb5785758310f2c49ed65058f91d4617ff441b2a99d"
